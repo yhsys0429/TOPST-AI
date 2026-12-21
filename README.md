@@ -1,6 +1,6 @@
 # TOPST-AI
 
-[엣지 NPU 기반 실시간 안전·화재 관제 시스템 시연 영상 (YouTube)](https://www.youtube.com/watch?v=5sJB27_Z7Wk)
+[발표 자료 (Docs/1조 안전좋아.pdf)](Docs/1조%20안전좋아.pdf)
 
 [프로젝트 소개 영상 (Docs/TOPST-AI_소개.mp4)](Docs/TOPST-AI_소개.mp4): 검출 대상, 시스템 구성, 모델 개발 과정, NPU 추론 구조, 성과(추론 65→25 ms, 처리량 21→53 fps), 관제 웹·경고 부저 (약 4분, 자막)
 
